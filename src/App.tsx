@@ -19,7 +19,7 @@ function App() {
             isMobileMenuOpen={isMobileMenuOpen}
           />
 
-          <div className="flex">
+          <div className="md:flex ">
             <Sidebar
               isOpen={isMobileMenuOpen}
               onClose={() => setIsMobileMenuOpen(false)}
